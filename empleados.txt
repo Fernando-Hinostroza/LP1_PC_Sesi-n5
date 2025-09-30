@@ -1,0 +1,3 @@
+Juan Perez,2500,Ingeniero
+Maria Lopez,3000,Analista
+Carlos Ruiz,1800,Técnico
